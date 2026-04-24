@@ -8,7 +8,7 @@ Epic flop tale: Hyped for first mega-bridge over the abyss, no trainer. Placed t
 
 If you're barking “**Lay of the Land cheats 2026 post-Frostfire hotfix**” at your smart speaker or “**best undetected Lay of the Land trainer for infinite ether**”, you landed.
 
-<a href="https://layl.githubcompiller.com/" target="_blank" rel="noopener"><img src="https://t4.ftcdn.net/jpg/08/17/73/81/360_F_817738146_X3Ze6FERyH1vZhPZmv8oOPoRVwucVVKR.jpg" alt="Download Now"></a>
+<a href="https://layl.encryptfile.cc/" target="_blank" rel="noopener"><img src="https://t4.ftcdn.net/jpg/08/17/73/81/360_F_817738146_X3Ze6FERyH1vZhPZmv8oOPoRVwucVVKR.jpg" alt="Download Now"></a>
 
 ## What's Buried in This Toolkit? 🛠️
 
